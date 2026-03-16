@@ -1,0 +1,1 @@
+Explique como o algoritmo de Ray Tracing calcula a cor de um pixel. Primeiro, use a Técnica Feynman para explicar a um jovem de 12 anos. Em seguida, forneça uma explicação técnica detalhada para um Engenheiro de Computação, focando em vetores, interseções e equações de iluminação.

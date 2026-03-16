@@ -1,0 +1,1 @@
+Faça a decomposição numérica do número 142.981. Pense passo a passo (Chain-of-Thought). Identifique cada classe e ordem, separando centenas de milhar, dezenas de milhar, unidades de milhar, centenas, dezenas e unidades simples. Mostre a soma final que resulta no número.

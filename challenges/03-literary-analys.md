@@ -1,0 +1,1 @@
+Atue como um Especialista em Literatura Comparada e Filosofia Política. Analise os personagens de 'As Crônicas de Gelo e Fogo' e identifique quais possuem características inspiradas na filosofia de Maquiavel (especialmente de 'O Príncipe'). Apresente o resultado em uma tabela comparativa contendo: Personagem, Característica Maquiavélica e Exemplo na Obra.
